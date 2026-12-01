@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sophitia is your personal desktop companion for prompts, knowledge and creative projects.">
+  <meta name="theme-color" content="#121421">
+  <title>Sophitia · Big ideas. Tiny owl.</title>
+  <link rel="icon" href="assets/sophitia-windows-icon.png">
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 16px/1.6 system-ui, sans-serif;
+      background: #121421;
+      color: #f4edfa;
+      --muted: #c9c7d8;
+      --mint: #83e0d1;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .wrap { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+    a { color: var(--mint); text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid var(--mint); outline-offset: 4px; }
+
+    .top, .actions, .footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem 1.25rem;
+      align-items: center;
+    }
+
+    .top { justify-content: space-between; padding: 1.1rem 0; }
+    .top nav { display: flex; flex-wrap: wrap; gap: .5rem 1.15rem; }
+    .top a, .footer a { color: var(--muted); font-size: .9rem; }
+    .wordmark { font-weight: 700; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
+      align-items: center;
+      gap: 1rem;
+      padding: clamp(1.5rem, 6vw, 4.5rem);
+      border: 1px solid #35334c;
+      border-radius: 1rem;
+      background:
+        radial-gradient(ellipse at 86% 20%, #1a3b46, transparent 53%),
+        radial-gradient(ellipse at 66% 90%, #372759, transparent 60%),
+        #191a2d;
+    }
+
+    h1, h2, p { margin: 0; }
+    h1 { font-size: clamp(2.85rem, 8vw, 5.25rem); letter-spacing: -.06em; line-height: 1; }
+    .slogan { margin: .55rem 0 .9rem; color: #dabdf6; font-size: clamp(1.35rem, 4vw, 2.15rem); font-weight: 700; line-height: 1.2; }
+    .description { max-width: 35ch; color: var(--muted); font-size: 1.05rem; }
+    .actions { margin-top: 1.45rem; }
+    .actions a { padding: .6rem .9rem; border: 1px solid #736086; border-radius: .55rem; text-decoration: none; font-weight: 650; color: #f4edfa; }
+    .actions a:hover { background: #392d4e; }
+    .actions .primary { border-color: var(--mint); background: var(--mint); color: #12282a; }
+    .actions .primary:hover { background: #a4ebdf; }
+    .mascot { display: block; width: min(100%, 22rem); height: auto; margin-inline: auto; }
+
+    .previews {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      margin-top: 2rem;
+    }
+
+    .preview h2 { margin-bottom: .65rem; font-size: clamp(1.1rem, 3vw, 1.35rem); }
+    .preview img { display: block; width: 100%; height: auto; border-radius: .75rem; }
+    .footer { margin-top: 2rem; padding: 1.15rem 0 1.6rem; border-top: 1px solid #35334c; }
+
+    @media (max-width: 640px) {
+      .hero, .previews { grid-template-columns: 1fr; }
+      .mascot { width: min(65%, 14rem); grid-row: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <span class="wordmark">Sophitia</span>
+    <nav aria-label="Main navigation">
+      <a href="#workspace">Workspace</a>
+      <a href="#themes">Themes</a>
+      <a href="https://github.com/code-esthetics/sophitia">GitHub</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="product-name">
+      <div>
+        <h1 id="product-name">Sophitia</h1>
+        <p class="slogan">Big ideas. Tiny owl.</p>
+        <p class="description">Your personal desktop companion for prompts, knowledge and creative projects.</p>
+        <div class="actions">
+          <a class="primary" href="https://github.com/code-esthetics/sophitia/releases">Browse Releases</a>
+          <a href="owl/">Ask Sophitia</a>
+        </div>
+      </div>
+      <img class="mascot" src="assets/sophitia-owl.png" width="1024" height="1024" alt="">
+    </section>
+    <div class="previews">
+      <section id="workspace" class="preview">
+        <h2>Your Personal Workspace</h2>
+        <img src="assets/workspace.png" width="1440" height="930" alt="Sophitia prototype screens showing prompt channels, project notes and linked files.">
+      </section>
+      <section id="themes" class="preview">
+        <h2>Eight Moods, One Familiar</h2>
+        <img src="assets/themes.png" width="1440" height="1040" alt="Sophitia theme previews in graphite, violet, obsidian, pearl, blue-grey, teal, rose and ivory.">
+      </section>
+    </div>
+  </main>
+  <footer class="wrap footer">
+    <a href="https://github.com/code-esthetics/sophitia/discussions">Share Feedback</a>
+    <a href="https://github.com/code-esthetics/sophitia/blob/main/ROADMAP.md">Roadmap</a>
+    <a href="https://github.com/code-esthetics/sophitia/blob/main/PRIVACY.md">Privacy</a>
+  </footer>
+</body>
+</html>
