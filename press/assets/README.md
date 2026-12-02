@@ -7,7 +7,7 @@
 | [Spaces](spaces.webp) | The browser prototype’s project workspace with sample content. |
 | [Files inside a Space](spaces_files.webp) | Linked files shown inside a sample Space in the browser prototype. |
 | [Compact icon](favicon.png) | The compact Sophitia owl icon used on the product website. |
-| [Editorial card (PNG)](sophitia-editorial-card.png) · [SVG](sophitia-editorial-card.svg) | A 1200 × 630 graphic introducing Sophitia as a Windows desktop companion. |
+| [GitHub banner (PNG)](sophitia-github-banner.png) · [SVG](sophitia-github-banner.svg) | The Sophitia README banner with the official owl artwork and product tagline. |
 
 Keep the mascot’s proportions and colours. Caption product screenshots as browser prototype imagery, and preserve the original files when exporting or cropping artwork for publication.
 
